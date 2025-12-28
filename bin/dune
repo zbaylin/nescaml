@@ -1,0 +1,4 @@
+(executable
+ (name ocamlnes)
+ (public_name ocamlnes)
+ (libraries std tsdl tgls.tgl3 eio_main ines logs.fmt pcf))

@@ -1,0 +1,3 @@
+(library
+ (name pcf)
+ (libraries std))

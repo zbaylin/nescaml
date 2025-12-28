@@ -1,0 +1,3 @@
+(library
+ (name ocamlnes_lib)
+ (libraries ines))
